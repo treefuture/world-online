@@ -1666,8 +1666,8 @@
           ]
         },
         {
-          "label": "已巳如意",
-          "value": "已巳如意",
+          "label": "巳巳如意",
+          "value": "巳巳如意",
           "insight": 400,
           "ignoreMagicFeedback": 400,
           "attribute": [
@@ -1750,6 +1750,23 @@
           "type": "不详",
           "invalid": "永久",
           "status": "自动绑定",
+          "version": [
+            "古德"
+          ]
+        },
+        {
+          "label": "怨恨之灵",
+          "value": "怨恨之灵",
+          "ignoreInsight": 400,
+          "disregardState": 400,
+          "attribute": [
+            "无视洞察+400",
+            "无视状态抵抗+400"
+          ],
+          "channel": "不详",
+          "type": "不详",
+          "invalid": "永久",
+          "status": "不详",
           "version": [
             "古德"
           ]

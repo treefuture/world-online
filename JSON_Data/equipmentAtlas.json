@@ -248348,6 +248348,909 @@
             "entryStatus": "completed"
           }
         ]
+      },
+      {
+        "label": "宠物装备图鉴",
+        "value": "petArmorAtlas",
+        "children": [
+          {
+            "name": "神奇宠物腰带",
+            "value": "神奇宠物腰带",
+            "status": "自动绑定",
+            "types": "宠物装备",
+            "identify": "可鉴定",
+            "quality": "精致",
+            "enhancementRate": "不详",
+            "highestStarRating": "不详",
+            "channel": [],
+            "attribute": [
+              "劈砍防御力：不详 ==> 95",
+              "穿刺防御力：不详 ==> 95",
+              "魔法防御力：不详 ==> 95"
+            ],
+            "option": [
+              {
+                "label": "劈砍防御力",
+                "value": "chopDefense"
+              },
+              {
+                "label": "穿刺防御力",
+                "value": "punctureDefense"
+              },
+              {
+                "label": "魔法防御力",
+                "value": "magicDefense"
+              }
+            ],
+            "constantAttribute": [],
+            "fixedAttribute": [],
+            "identificationAttribute": [
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "生命上限",
+                    "value": "basicHP"
+                  },
+                  {
+                    "label": "生命上限百分比",
+                    "value": "bloodVolumePercentage"
+                  }
+                ],
+                "attribute": [
+                  "生命上限",
+                  "生命上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "法力上限",
+                    "value": "mana"
+                  },
+                  {
+                    "label": "法力上限百分比",
+                    "value": "manaPercentage"
+                  }
+                ],
+                "attribute": [
+                  "法力上限",
+                  "法力上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              }
+            ],
+            "advancedAttribute": [],
+            "skill": [
+              "神奇闪罩(4级)",
+              "神奇免罩(4级)",
+              "神奇挡罩(4级)"
+            ],
+            "levelLimits": 50,
+            "wearingRestrictions": [],
+            "durable": 0,
+            "describe": "可到风雪之城商店合成技能，单件装备最高可合成4级技能，等级越高可获得护盾属性",
+            "coordinatesEffect": {
+              "attribute": [
+                "4件：闪避百分比+5%",
+                "6件：格挡百分比+10%",
+                "8件：伤害减免百分比+15%"
+              ]
+            },
+            "entryStatus": "simulatable",
+            "chopDefense": "不详",
+            "punctureDefense": "不详",
+            "magicDefense": "不详"
+          },
+          {
+            "name": "神奇宠物手甲",
+            "value": "神奇宠物手甲",
+            "status": "自动绑定",
+            "types": "宠物装备",
+            "identify": "可鉴定",
+            "quality": "精致",
+            "enhancementRate": "不详",
+            "highestStarRating": "不详",
+            "channel": [],
+            "attribute": [
+              "劈砍防御力：不详 ==> 95",
+              "穿刺防御力：不详 ==> 95",
+              "魔法防御力：不详 ==> 95"
+            ],
+            "option": [
+              {
+                "label": "劈砍防御力",
+                "value": "chopDefense"
+              },
+              {
+                "label": "穿刺防御力",
+                "value": "punctureDefense"
+              },
+              {
+                "label": "魔法防御力",
+                "value": "magicDefense"
+              }
+            ],
+            "constantAttribute": [],
+            "fixedAttribute": [],
+            "identificationAttribute": [
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "生命上限",
+                    "value": "basicHP"
+                  },
+                  {
+                    "label": "生命上限百分比",
+                    "value": "bloodVolumePercentage"
+                  }
+                ],
+                "attribute": [
+                  "生命上限",
+                  "生命上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "法力上限",
+                    "value": "mana"
+                  },
+                  {
+                    "label": "法力上限百分比",
+                    "value": "manaPercentage"
+                  }
+                ],
+                "attribute": [
+                  "法力上限",
+                  "法力上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              }
+            ],
+            "advancedAttribute": [],
+            "skill": [
+              "神奇闪罩(4级)",
+              "神奇免罩(4级)",
+              "神奇挡罩(4级)"
+            ],
+            "levelLimits": 50,
+            "wearingRestrictions": [],
+            "durable": 0,
+            "describe": "可到风雪之城商店合成技能，单件装备最高可合成4级技能，等级越高可获得护盾属性",
+            "coordinatesEffect": {
+              "attribute": [
+                "4件：闪避百分比+5%",
+                "6件：格挡百分比+10%",
+                "8件：伤害减免百分比+15%"
+              ]
+            },
+            "entryStatus": "simulatable",
+            "chopDefense": "不详",
+            "punctureDefense": "不详",
+            "magicDefense": "不详"
+          },
+          {
+            "name": "神奇宠物肩甲",
+            "value": "神奇宠物肩甲",
+            "status": "自动绑定",
+            "types": "宠物装备",
+            "identify": "可鉴定",
+            "quality": "精致",
+            "enhancementRate": "不详",
+            "highestStarRating": "不详",
+            "channel": [],
+            "attribute": [
+              "劈砍防御力：不详 ==> 95",
+              "穿刺防御力：不详 ==> 95",
+              "魔法防御力：不详 ==> 95"
+            ],
+            "option": [
+              {
+                "label": "劈砍防御力",
+                "value": "chopDefense"
+              },
+              {
+                "label": "穿刺防御力",
+                "value": "punctureDefense"
+              },
+              {
+                "label": "魔法防御力",
+                "value": "magicDefense"
+              }
+            ],
+            "constantAttribute": [],
+            "fixedAttribute": [],
+            "identificationAttribute": [
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "生命上限",
+                    "value": "basicHP"
+                  },
+                  {
+                    "label": "生命上限百分比",
+                    "value": "bloodVolumePercentage"
+                  }
+                ],
+                "attribute": [
+                  "生命上限",
+                  "生命上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "法力上限",
+                    "value": "mana"
+                  },
+                  {
+                    "label": "法力上限百分比",
+                    "value": "manaPercentage"
+                  }
+                ],
+                "attribute": [
+                  "法力上限",
+                  "法力上限百分比"
+                ],
+                "basic": [
+                  "不详~250",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              },
+              {
+                "name": "鉴定属性",
+                "value": "鉴定属性",
+                "option": [
+                  {
+                    "label": "格挡",
+                    "value": "block"
+                  },
+                  {
+                    "label": "格挡百分比",
+                    "value": "blockPercentage"
+                  },
+                  {
+                    "label": "伤害减免",
+                    "value": "damageReduction"
+                  },
+                  {
+                    "label": "伤害减免百分比",
+                    "value": "damageReductionPercentage"
+                  },
+                  {
+                    "label": "闪避",
+                    "value": "dodge"
+                  },
+                  {
+                    "label": "闪避百分比",
+                    "value": "dodgePercentage"
+                  },
+                  {
+                    "label": "魔法防御力",
+                    "value": "magicDefense"
+                  },
+                  {
+                    "label": "魔法防御力百分比",
+                    "value": "magicDefensePercentage"
+                  },
+                  {
+                    "label": "劈砍防御力",
+                    "value": "chopDefense"
+                  },
+                  {
+                    "label": "劈砍防御力百分比",
+                    "value": "chopDefensePercentage"
+                  },
+                  {
+                    "label": "穿刺防御力",
+                    "value": "punctureDefense"
+                  },
+                  {
+                    "label": "穿刺防御力百分比",
+                    "value": "punctureDefensePercentage"
+                  }
+                ],
+                "attribute": [
+                  "格挡(需绑定)",
+                  "格挡百分比(需绑定)",
+                  "伤害减免(需绑定)",
+                  "伤害减免百分比(需绑定)",
+                  "闪避(需绑定)",
+                  "闪避百分比(需绑定)",
+                  "魔法防御力(需绑定)",
+                  "魔法防御力百分比(需绑定)",
+                  "劈砍防御力(需绑定)",
+                  "劈砍防御力百分比(需绑定)",
+                  "穿刺防御力(需绑定)",
+                  "穿刺防御力百分比(需绑定)"
+                ],
+                "basic": [
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%",
+                  "不详~25",
+                  "不详~5%"
+                ],
+                "strongest": [
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详",
+                  "不详"
+                ]
+              }
+            ],
+            "advancedAttribute": [],
+            "skill": [
+              "神奇闪罩(4级)",
+              "神奇免罩(4级)",
+              "神奇挡罩(4级)"
+            ],
+            "levelLimits": 50,
+            "wearingRestrictions": [],
+            "durable": 0,
+            "describe": "可到风雪之城商店合成技能，单件装备最高可合成4级技能，等级越高可获得护盾属性",
+            "coordinatesEffect": {
+              "attribute": [
+                "4件：闪避百分比+5%",
+                "6件：格挡百分比+10%",
+                "8件：伤害减免百分比+15%"
+              ]
+            },
+            "entryStatus": "simulatable",
+            "chopDefense": "不详",
+            "punctureDefense": "不详",
+            "magicDefense": "不详"
+          }
+        ]
       }
     ],
     "applets": [
